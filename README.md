@@ -1,2 +1,2 @@
-#Gradle demo
+# Gradle demo project
 
