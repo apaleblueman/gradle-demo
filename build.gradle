@@ -4,3 +4,16 @@
  * This is a general purpose Gradle build.
  * Learn more about Gradle by exploring our Samples at https://docs.gradle.org/9.9.3/samples
  */
+description = "A basic Gradle project"
+
+task helloGradle {
+    doLast {
+        println 'Hello, Gradle!'
+    }
+}
+
+task byeGradle {
+    doLast {
+        println 'Bye, Gradle!'
+    }
+}
